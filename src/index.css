@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.tracking-tight h1{
+color: black;
+font-size: 34px;
+font-weight: 700;
+}
